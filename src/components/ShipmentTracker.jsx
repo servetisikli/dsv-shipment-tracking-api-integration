@@ -107,7 +107,7 @@ function ShipmentTracker() {
                   className="w-full px-4 py-4 text-base border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 bg-white"
                   placeholder={
                     searchType === "booking"
-                      ? "Enter your Booking ID (e.g., 1234567890)"
+                      ? "Enter your Booking ID (e.g., 123456789)"
                       : "Enter your TMS ID (e.g., SDFW0000123)"
                   }
                   value={inputValue}
