@@ -100,7 +100,7 @@ function ShipmentTracker() {
             <label className="block text-sm font-semibold text-gray-800 mb-3 uppercase tracking-wide">
               {searchType === "booking" ? "Booking ID" : "TMS ID"}
             </label>
-            <div className="flex gap-3">
+            <div className="flex flex-col sm:flex-row gap-3">
               <div className="flex-1 relative">
                 <input
                   type="text"
@@ -120,7 +120,7 @@ function ShipmentTracker() {
               <button
                 onClick={handleFetchShipment}
                 disabled={!inputValue || loading}
-                className="px-8 py-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:bg-gray-400 disabled:cursor-not-allowed transition-all duration-200 font-semibold shadow-lg hover:shadow-xl"
+                className="py-4 px-8 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:bg-gray-400 disabled:cursor-not-allowed transition-all duration-200 font-semibold shadow-lg hover:shadow-xl w-full sm:w-auto"
               >
                 {loading ? (
                   <div className="flex items-center justify-center gap-2">
@@ -128,7 +128,7 @@ function ShipmentTracker() {
                     <span>Tracking</span>
                   </div>
                 ) : (
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center justify-center gap-2">
                     <svg
                       className="w-4 h-4"
                       fill="none"
