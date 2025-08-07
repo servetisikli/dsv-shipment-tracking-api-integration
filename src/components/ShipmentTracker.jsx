@@ -113,9 +113,6 @@ function ShipmentTracker() {
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                 />
-                <div className="absolute right-4 top-1/2 transform -translate-y-1/2">
-                  <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                </div>
               </div>
               <button
                 onClick={handleFetchShipment}
